@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GoAified HR/IT Helpdesk Agent — Demo Video</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; min-height: 100vh; display: flex; flex-direction: column;
+    align-items: center; justify-content: center; gap: 18px; padding: 28px 18px;
+    font-family: "Segoe UI", Calibri, Arial, sans-serif;
+    background: radial-gradient(1200px 700px at 8% 0%, #12304a 0%, #0b1726 45%, #070d16 100%);
+    color: #e9f1f8;
+  }
+  h1 { margin: 0; font-size: 26px; text-align: center; font-weight: 650; letter-spacing: -0.2px; }
+  .sub { color: #9db2c7; font-size: 15px; text-align: center; margin-top: -8px; }
+  video {
+    width: min(960px, 100%); aspect-ratio: 16 / 9; background: #000;
+    border: 1px solid rgba(86,214,201,.35); border-radius: 14px;
+    box-shadow: 0 22px 60px rgba(0,0,0,.45);
+  }
+  .meta { font-size: 14px; color: #8298ad; text-align: center; max-width: 760px; line-height: 1.5; }
+  a { color: #56d6c9; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  .pillrow { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; }
+  .pill { font-size: 13px; padding: 5px 11px; border-radius: 999px; background: rgba(255,255,255,.07); border: 1px solid rgba(255,255,255,.14); color: #d6e5f2; }
+</style>
+</head>
+<body>
+  <h1>HR/IT Helpdesk Agent — GoAified Assignment Demo</h1>
+  <div class="sub">Deepankar Gupta · NIT Raipur (2025–2029) · 19 Dec 2026 · 3 min 44 sec</div>
+  <video controls preload="metadata" playsinline poster="poster.png">
+    <source src="demo.mp4" type="video/mp4">
+    Your browser does not support the video tag. <a href="demo.mp4">Download the video</a>.
+  </video>
+  <div class="pillrow">
+    <span class="pill">LangGraph state graph</span>
+    <span class="pill">Policy RAG + source citations</span>
+    <span class="pill">MCP stdio server (leave balance)</span>
+    <span class="pill">Injection + PII guardrails</span>
+    <span class="pill">Voice input/output</span>
+  </div>
+  <div class="meta">
+    Code: <a href="https://github.com/DeepannkarGupta0/goaified-hr-helpdesk-agent">github.com/DeepannkarGupta0/goaified-hr-helpdesk-agent</a><br>
+    10/10 required tests + PII redaction PASS · policies and employee data are synthetic.
+  </div>
+</body>
+</html>
